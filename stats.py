@@ -1,5 +1,7 @@
 """Descriptive statistics for sequences of numbers."""
 
+import math
+
 
 def average(values):
     """Return the arithmetic mean of `values`."""
@@ -9,7 +11,8 @@ def average(values):
 def percentile(values, pct):
     """Return the `pct`-th percentile (0-100) of `values`, nearest-rank method."""
     ordered = sorted(values)
-    return ordered[int(pct / 100 * len(ordered))]
+    rank = max(1, math.ceil(pct / 100 * len(ordered)))
+    return ordered[rank - 1]
 
 
 def spread(values):

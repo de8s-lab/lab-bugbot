@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "hooks": {
+  "sessionStart": [
+   {
+    "command": "sh /agent/repos/lab-bugbot/.cursor/hook-probe.sh"
+   }
+  ],
+  "preToolUse": [
+   {
+    "command": "sh /agent/repos/lab-bugbot/.cursor/hook-probe.sh"
+   }
+  ],
+  "postToolUse": [
+   {
+    "command": "sh /agent/repos/lab-bugbot/.cursor/hook-probe.sh"
+   }
+  ],
+  "stop": [
+   {
+    "command": "sh /agent/repos/lab-bugbot/.cursor/hook-probe.sh"
+   }
+  ]
+ }
+}

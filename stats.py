@@ -1,0 +1,17 @@
+"""Descriptive statistics for sequences of numbers."""
+
+
+def average(values):
+    """Return the arithmetic mean of `values`."""
+    return sum(values) / len(values)
+
+
+def percentile(values, pct):
+    """Return the `pct`-th percentile (0-100) of `values`, nearest-rank method."""
+    ordered = sorted(values)
+    return ordered[int(pct / 100 * len(ordered))]
+
+
+def spread(values):
+    """Return max minus min."""
+    return max(values) - min(values)
